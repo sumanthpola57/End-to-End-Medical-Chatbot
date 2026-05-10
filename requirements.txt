@@ -1,0 +1,11 @@
+flask
+pypdf
+python-dotenv
+pinecone-client
+langchain==0.1.20
+langchain-pinecone
+langchain-community==0.0.38
+langchain-openai
+langchain-groq
+langchain-huggingface
+boto3
